@@ -20,6 +20,7 @@ I'm a **Data Science Professional** and **Full-Stack Blockchain Developer** pass
 - NumPy
 - Scikit-learn
 - TensorFlow
+- Pytorch
 
 ### **Blockchain & Web3**
 - Solidity
@@ -89,22 +90,11 @@ Modular Solidity smart contracts demonstrating blockchain development progressio
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=BlazedLith&theme=tokyonight&hide_border=true" alt="GitHub Streak" /> 
 </div>
 
-## 🎯 GSOC 2025 Goals
-
-**Focus Areas:**
-- Machine Learning algorithm optimization
-- Scientific data analysis and visualization
-- Open-source ML tool development
-- Documentation and community contribution
-
-## Current Learning Path
-
-**Immediate Focus (October 2025):**
-- Active **open-source contributions** to get familiar with more advanced workflows and contribute to the society
 
 **Next Steps:**
 - **CS50 SQL** - Database management for data science
 - **CS50R** - Statistical programming and data analysis
+- **GSOC** - Aiming for ML4SCI organization
 
 ##  Let's Connect
 
