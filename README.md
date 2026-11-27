@@ -4,8 +4,9 @@
 
 ## About Me
 
-I'm a **Data Science Professional** and **Full-Stack Blockchain Developer** passionate about leveraging cutting-edge technology to solve real-world problems. Currently pursuing opportunities in **Machine Learning** and **Data Science** domains.
+I'm a **BS Data Science student at NUST (SEECS)** and a **Full-Stack Blockchain Developer** passionate about leveraging cutting-edge technology to solve real-world problems. My work focuses on **Machine Learning** and **Data Science**.
 
+- **NeurIPS 2026 author** — paper accepted at the Sim2Science workshop: *Simulator Brightness Shortcuts and Their Effects on AUROC: A Case Study in Strong-Lens Finding*
 - **Certified IBM Data Scientist** with expertise in Python, ML, and data visualization
 - **Blockchain Developer** specializing in Solidity smart contracts and Web3 applications
 - Recently Completed **Andrew Ng's Machine Learning Specialization** and **CS50 AI**
@@ -51,6 +52,14 @@ I'm a **Data Science Professional** and **Full-Stack Blockchain Developer** pass
 
 ##  Featured Projects
 
+### [Simulator Brightness Shortcuts in Strong-Lens Finding](https://github.com/BlazedLith/brightness-shortcuts-research)
+
+Code accompanying my **NeurIPS 2026 Sim2Science workshop** paper, *Simulator Brightness Shortcuts and Their Effects on AUROC: A Case Study in Strong-Lens Finding* — an audit of brightness shortcuts and low-FPR performance in sim-to-real strong-lens finding.
+
+- **Tech Stack:** Python, PyTorch, Jupyter
+- **Contents:** Four analysis notebooks covering brightness distributions, a brightness-only classifier, CNN confidence analysis, and robustness/decorrelation tests
+
+
 ### [TSender - Multi-Chain Token Airdrop Platform](https://github.com/BlazedLith/TSender)
 **Live Demo:** [t-sender-khaki.vercel.app](https://t-sender-khaki.vercel.app/)
 
@@ -94,11 +103,11 @@ Modular Solidity smart contracts demonstrating blockchain development progressio
 **Next Steps:**
 - **CS50 SQL** - Database management for data science
 - **CS50R** - Statistical programming and data analysis
-- **GSOC** - Aiming for ML4SCI organization
+- **GSoC 2026** - Completed the ML4SCI (DeepLense) evaluation tasks
 
 ##  Let's Connect
 
-- **LinkedIn:** [Connect with me](www.linkedin.com/in/wasiq-amir) 
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/wasiq-amir) 
 - **Email:** wasiqamir3@gmail.com
 - **Discord:** BlazedLith
 
