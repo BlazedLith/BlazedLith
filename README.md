@@ -1,122 +1,46 @@
-# Hi there, I'm BlazedLith 👋
+# Hi, I'm Wasiq Amir
 
-[![Profile Views](https://komarev.com/ghpvc/?username=BlazedLith&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/BlazedLith)
+**BS Data Science student at NUST (SEECS)** · Islamabad, Pakistan · Expected June 2028 · CGPA 3.54 / 4.00
 
-## About Me
+I'm a **Data Science and Machine Learning** researcher and practitioner. My work focuses on rigorous model evaluation — sim-to-real diagnostics, fairness analysis, and multimodal ML — with an emphasis on measuring what models actually learn, not just headline metrics.
 
-I'm a **BS Data Science student at NUST (SEECS)** and a **Full-Stack Blockchain Developer** passionate about leveraging cutting-edge technology to solve real-world problems. My work focuses on **Machine Learning** and **Data Science**.
+- **Research Assistant, TUKL R&D Lab, SEECS NUST** (Jun 2026 – present) — multimodal depression severity estimation from conversational video and audio (AVEC 2014 test MAE 6.99 / RMSE 9.49); manuscript in preparation
+- **NeurIPS 2026 author** — *"Simulator Brightness Shortcuts and Their Effects on AUROC: A Case Study in Strong-Lens Finding"*, accepted at the Sim2Science workshop
+- **AI Engineer (part-time), Muren AI** (Jun – Nov 2026) — voice-interview pipelines and RAG systems, after starting as an AI Engineer Intern
+- Looking for **remote Data Science / ML internships, jobs, and research assistantships**
 
-- **NeurIPS 2026 author** — paper accepted at the Sim2Science workshop: *Simulator Brightness Shortcuts and Their Effects on AUROC: A Case Study in Strong-Lens Finding*
-- **Certified IBM Data Scientist** with expertise in Python, ML, and data visualization
-- **Blockchain Developer** specializing in Solidity smart contracts and Web3 applications
-- Recently Completed **Andrew Ng's Machine Learning Specialization** and **CS50 AI**
-- Building production-ready decentralized applications with real-world utility
-
-## Tech Stack
-
-### **Data Science & ML**
-- Python
-- Jupyter
-- Pandas
-- NumPy
-- Scikit-learn
-- TensorFlow
-- Pytorch
-
-### **Blockchain & Web3**
-- Solidity
-- Ethereum
-- Web3.js
-
-### **Full-Stack Development**
-- TypeScript
-- JavaScript
-- Next.js
-- React
-- Node.js
-
-### **Tools & Platforms**
-- Git
-- Foundry
-- Power BI
-
-## Certifications & Achievements
-
-- **IBM Data Science Professional Certificate** (12 Courses) - *Completed*
-- **Microsoft Power BI Data Analyst Professional Certificate** - *Completed*
-- **Harvard CS50P (Python)** - *Completed*
-- **University of Michigan Statistics with Python** - *Completed*
-- **Harvard CS50 AI** - *Completed*
-- **Cyfrin Full-Stack Blockchain Course** - *Completed*
-- **Andrew Ng's Machine Learning Specialization** - *Completed*
-
-##  Featured Projects
+## Featured projects
 
 ### [Simulator Brightness Shortcuts in Strong-Lens Finding](https://github.com/BlazedLith/brightness-shortcuts-research)
+Code accompanying my NeurIPS 2026 Sim2Science workshop paper. An audit showing an 8-feature brightness-only classifier recovers 95–102% of a reported naive AUROC while capturing under 20% of TPR at 1% FPR — and what that means for claims of morphological learning.
+**Python · PyTorch · statistical diagnostics (Cohen's d, bootstrap CIs, Spearman)**
 
-Code accompanying my **NeurIPS 2026 Sim2Science workshop** paper, *Simulator Brightness Shortcuts and Their Effects on AUROC: A Case Study in Strong-Lens Finding* — an audit of brightness shortcuts and low-FPR performance in sim-to-real strong-lens finding.
+### [Depression Severity Prediction from Audiovisual Data](https://github.com/BlazedLith/Depression-Detection)
+Session-level BDI-II prediction from AVEC 2014 interview videos, using a late-fusion ensemble of MobileNetV3 facial features, eGeMAPS audio features, and a regional temporal-attention Transformer.
+**Python · PyTorch · multimodal fusion**
 
-- **Tech Stack:** Python, PyTorch, Jupyter
-- **Contents:** Four analysis notebooks covering brightness distributions, a brightness-only classifier, CNN confidence analysis, and robustness/decorrelation tests
+### [30-Day Hospital Readmission Prediction](https://github.com/BlazedLith/Readmission_Prediction)
+Comparative ML study on ~70k diabetic patient encounters: LR, Decision Tree, Random Forest, XGBoost and a soft-voting ensemble, with statistical significance testing and a fairness analysis that reduced Equal Opportunity Difference across racial groups from 17.4 to 1.2 percentage points. Includes a multi-page Streamlit app.
+**Python · scikit-learn · XGBoost · Streamlit**
 
+### [Litmus — AI Research-Paper Triage](https://github.com/BlazedLith/Litmus)
+Live web app that helps researchers decide whether a paper is worth a deep read: paste an abstract or upload a PDF for a relevance score, methodological red flags, and a read / skim / skip verdict. [Try it live](https://litmus-ruddy.vercel.app/)
+**TypeScript · FastAPI / Next.js · LLM APIs**
 
-### [TSender - Multi-Chain Token Airdrop Platform](https://github.com/BlazedLith/TSender)
-**Live Demo:** [t-sender-khaki.vercel.app](https://t-sender-khaki.vercel.app/)
+## Tech stack
 
-A production-ready Web3 application for batch ERC20 token distribution across **7 blockchain networks**.
+- **Languages:** Python (primary), SQL, C++, JavaScript / TypeScript
+- **ML / DL:** PyTorch, scikit-learn, XGBoost, CNNs, Transformers, multimodal fusion, class imbalance, fairness post-processing
+- **Evaluation:** AUROC, TPR@FPR, MAE / RMSE / CCC / PCC, DeLong tests, Cohen's d, Spearman correlation, bootstrap CIs
+- **Data & tools:** NumPy, Pandas, OpenCV, Git, FastAPI, Streamlit, Pinecone, n8n
+- **Methods:** Experimental design and ablations, subject-wise cross-validation, sim-to-real diagnostics, scientific writing
 
-- **Tech Stack:** Next.js 15, TypeScript, Solidity, Wagmi, RainbowKit
-- **Features:** Multi-chain support, gas optimization, real-time validation
-- **Impact:** Deployed on Ethereum, Arbitrum, Optimism, Base, ZKSync Era
+## Certifications
 
-### [Data Science Journey - IBM Certification Portfolio](https://github.com/BlazedLith/Data-Science-IBM)
+IBM Data Science Professional Certificate · Andrew Ng Machine Learning Specialization · Harvard CS50 AI · University of Michigan Statistics with Python
 
-Comprehensive collection of data science projects showcasing machine learning, statistical analysis, and data visualization expertise.
+## Contact
 
-- **Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
-- **Projects:** Predictive modeling, data cleaning, visualization dashboards
-- **Skills:** Statistical analysis, ML algorithms, data preprocessing
-
-### [Smart Contracts Learning Repository](https://github.com/BlazedLith/Smart-Contracts)
-
-Modular Solidity smart contracts demonstrating blockchain development progression from basic storage to complex DeFi patterns.
-
-- **Tech Stack:** Solidity, Foundry, JavaScript, Hardhat
-- **Features:** Auction systems, funding mechanisms, storage patterns
-- **Focus:** Gas optimization, security best practices, testing
-
-## GitHub Analytics
-
-<div align="center"> 
-  <img src="https://github-readme-stats.vercel.app/api?username=BlazedLith&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" /> 
-</div> 
-
-<div align="center"> 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlazedLith&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" /> 
-</div> 
-
-<div align="center"> 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BlazedLith&theme=tokyonight&hide_border=true" alt="GitHub Streak" /> 
-</div>
-
-
-**Next Steps:**
-- **CS50 SQL** - Database management for data science
-- **CS50R** - Statistical programming and data analysis
-- **GSoC 2026** - Completed the ML4SCI (DeepLense) evaluation tasks
-
-##  Let's Connect
-
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/wasiq-amir) 
-- **Email:** wasiqamir3@gmail.com
-- **Discord:** BlazedLith
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
-</div>
-
-<div align="center">
-  <em>💡 "Code is poetry written in logic" - Building the future one commit at a time</em>
-</div>
+- Email: wasiqamir3@gmail.com
+- LinkedIn: [linkedin.com/in/wasiq-amir](https://www.linkedin.com/in/wasiq-amir)
+- GitHub: [github.com/BlazedLith](https://github.com/BlazedLith)
